@@ -4,8 +4,12 @@ import numpy as np
 import joblib
 
 # Load saved files
-model = joblib.load('fraud_detection_model.pkl')
-threshold = joblib.load('fraud_threshold.pkl')
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+model = joblib.load(os.path.join(BASE_DIR, 'fraud_detection_model.pkl'))
+threshold = joblib.load(os.path.join(BASE_DIR, 'fraud_threshold.pkl'))
 
 encoder = joblib.load('fraud_encoder.pkl')
 scaler = joblib.load('fraud_scaler.pkl')
