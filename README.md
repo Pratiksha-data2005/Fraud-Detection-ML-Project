@@ -7,7 +7,6 @@ The main objective is to identify potentially fraudulent transactions based on t
 
 ## 2. Dataset
 - **Dataset:** Fraud Detection Dataset
-- **Source:** [Kaggle – Fraud Detection Dataset](https://www.kaggle.com/datasets/ranjitmandal/fraud-detection-dataset-csv)
 - **Total Records:** 50,119
 - **Target Variable:** `Fraudulent`
   - 0 – Legitimate Transaction
